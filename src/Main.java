@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner teclado = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
         int opcion;
 
         System.out.println("===== AGENDA DE CONTACTOS =====");
@@ -12,10 +12,10 @@ public class Main {
         System.out.println("4. Salir");
         System.out.print("Elige una opción: ");
 
-        opcion = teclado.nextInt();
+        opcion = sc.nextInt();
 
         System.out.println("Has seleccionado la opción: " + opcion);
 
-        teclado.close();
+        sc.close();
     }
 }
